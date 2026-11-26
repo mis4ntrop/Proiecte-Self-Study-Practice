@@ -1,0 +1,16 @@
+//Citiți un număr n și afișați tabla înmulțirii lui cu numerele de la 1 la 10.
+#include <stdio.h>
+int main()
+
+{printf("Introduceti un numar:\n");
+int numar, inmultitor=1;
+scanf ("%d", &numar);
+while (inmultitor<=10)
+{
+int rezultat=numar*inmultitor;
+printf("\nNumarul %d inmultit cu %d rezulta %d.", numar, inmultitor, rezultat);
+inmultitor=inmultitor+1;
+}
+printf(" Aceasta a fost tabla inmultirii lui %d de la 1 la 10.", numar);
+return 0;
+}
