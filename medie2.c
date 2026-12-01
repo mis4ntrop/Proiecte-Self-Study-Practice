@@ -1,3 +1,4 @@
+/Citiți numărul n și apoi n numere. Afișați media lor aritmetică. Atenție la împărțire și la cazul n = 0.
 #include <stdio.h>
 int main()
 {
