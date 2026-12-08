@@ -1,0 +1,46 @@
+/*Ecuatia de grad 2
+si grad 1.*/
+#include <stdio.h>
+#include <math.h>
+int main()
+{
+    int a,b,c;
+    float x;
+    printf("\nIntroduceti doi sau trei coeficienti: ");
+    int grad=scanf("%d %d %d", &a, &b, &c);
+    printf("Gradul ecuatiei este:%d", grad);
+    float delta=b*b-4*a*c;
+
+    if(grad==3)
+    {
+        printf("\nEcuatia definitorie este %dx^2+%dx+%d=0.",a ,b, c);
+        if(delta>0)
+        {
+            x=(-1*b+delta)/2*a;
+            printf("\nX1 este %f.", x);
+            x=(-1*b-delta)/2*a;
+            printf("\nX2 este %f.", x);
+        }
+
+        if (delta==0)
+        {
+            x=(-1*b)/2*a;
+            printf("\nX este %f.", x);
+        }
+
+        if(delta<0)
+        {
+            printf("\nEcuatia nu are solutii reale.");
+        }
+    }
+    else if (grad==2)
+        {
+            printf("\nEcuatia definitorie este %dx+%d=0.", a,b );
+            x=(-1*b)/a;
+            printf("\nX este %f.", x);
+        }
+        else
+        printf("\nNu este o ecuatie valida de grad I sau II.");
+    return 0;
+}
+    
